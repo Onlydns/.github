@@ -1,1 +1,3 @@
-## onlydns.com Repo
+## OnlyDNS
+
+SDKs and MCP
